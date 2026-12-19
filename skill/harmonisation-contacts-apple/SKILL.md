@@ -32,7 +32,7 @@ Dans un environnement isolé (Codex par exemple), `open`, `osascript` et `log` d
 ### 1. Compiler et autoriser
 
 ```bash
-"$S/build.sh" "$W"
+zsh "$S/build.sh" "$W"
 ```
 
 Prévenir l'utilisateur qu'une fenêtre macOS va demander l'accès aux contacts. Une application séparée est nécessaire, car un terminal ou un agent sans le droit requis est refusé sans qu'aucune fenêtre ne s'affiche. Ne plus la recompiler ensuite : cela peut annuler l'autorisation.
