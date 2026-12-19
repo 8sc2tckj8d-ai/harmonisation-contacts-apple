@@ -1,0 +1,11 @@
+# Jamais de données de contacts dans le dépôt
+*.vcf
+*.abbu
+*.jsonl
+*.json
+*.html
+*.img
+*.app/
+*.skill
+__pycache__/
+.DS_Store
