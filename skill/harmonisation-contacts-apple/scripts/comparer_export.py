@@ -7,6 +7,8 @@ from commun import *
 chiffres = lambda v: re.sub(r"[^\d+]", "", v)
 
 def sig(c, serveur=False):
+    # Comparer les chiffres indépendamment des espaces et de l’ordre,
+    # tout en conservant les répétitions pour repérer un doublon.
     tel = [v for _, v in c["phones"]] if serveur else [p["value"] for p in c["phones"]]
     return tuple(nfc(c[f]).strip() for f in NOMS) + (tuple(sorted(map(chiffres, tel))),)
 

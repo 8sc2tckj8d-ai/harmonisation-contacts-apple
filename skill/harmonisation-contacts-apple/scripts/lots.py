@@ -13,6 +13,8 @@ if __name__ == "__main__":
     for n, d in (("limite", 10**6), ("debut", 0), ("taille", 6), ("attente", 18)): p.add_argument("--" + n, type=int, default=d)
     a = p.parse_args(); total = len(json.load(open(a.liste, encoding="utf-8"))["ops"]); js = os.path.join(os.path.dirname(os.path.abspath(__file__)), "contacts.js")
     i, fin = a.debut, min(total, a.debut + a.limite)
+    # Espacer les lots laisse du temps à la synchronisation. Les traces
+    # locales restent un indice à recouper avec un export du serveur.
     while i < fin:
         n, t, d = min(a.taille, fin - i), time.time(), time.strftime("%Y-%m-%d %H:%M:%S")
         r = subprocess.run(["osascript", "-l", "JavaScript", js, a.mode, a.liste, a.journal, str(i), str(n)], capture_output=True, text=True)

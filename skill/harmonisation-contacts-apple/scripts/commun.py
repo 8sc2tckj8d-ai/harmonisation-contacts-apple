@@ -13,6 +13,8 @@ def ecrire(p, o):
 def fiches(carnet): return {c["id"]: c for c in carnet["contacts"]}
 
 def appliquer(fiche, changes):
+    # Les listes de numéros sont imbriquées. Une copie superficielle
+    # modifierait aussi la référence utilisée pour vérifier le résultat.
     e = copy.deepcopy(fiche)
     for c in changes:
         if c["field"] == "phone": e["phones"][c["index"]]["value"] = c["after"]

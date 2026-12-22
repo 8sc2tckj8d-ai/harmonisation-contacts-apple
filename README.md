@@ -4,13 +4,7 @@
 
 Faire le ménage dans ses contacts iCloud depuis un Mac : noms en majuscules, numéros sans indicatif, organisations écrites de trois façons. Avec sauvegarde, test sur une fiche, journal et vérification du résultat, sans envoyer son carnet à un service tiers.
 
-> **Fourni tel quel, sans support ni maintenance garantie.**
-> Ce dépôt est partagé à titre d'exemple. L'auteur ne répond pas aux questions,
-> ne traite pas les demandes et n'examine pas les contributions. Les tickets
-> (Issues) sont fermés. Les utilisateurs peuvent s'entraider dans l'onglet
-> **Discussions**, sans garantie de réponse et **sans y publier de données de
-> contacts**. Vous restez seul responsable de votre carnet : faites une archive
-> complète avant de commencer.
+> Ce projet pédagogique est fourni en l’état, sans engagement de maintenance ni d’assistance individuelle. Les discussions entre utilisateurs doivent rester exemptes de données personnelles. Créer une archive complète du carnet et tester sur une fiche fictive avant toute modification.
 
 Utilisable **avec Claude ou Codex**, sous forme de compétence, ou **sans IA**, avec les scripts seuls.
 
@@ -87,3 +81,11 @@ Les tests n'utilisent que des contacts fictifs et ne touchent pas à votre carne
 ## Licence
 
 [MIT](LICENSE). Apple, iCloud, Claude, Codex et ChatGPT sont des marques de leurs propriétaires respectifs ; ce projet n'est affilié à aucun d'eux.
+
+## Contrôle automatisé
+
+Depuis la racine du dépôt, lancer `python3 -m unittest discover -s tests`. Les tests utilisent des données fictives.
+
+## Assistance par IA
+
+OpenAI Codex et Claude Code ont contribué à la rédaction ou à la revue de ce projet. L’auteur reste responsable des choix techniques et de la publication.

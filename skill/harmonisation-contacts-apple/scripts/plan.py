@@ -33,6 +33,8 @@ def telephone(v, pays):
     for g in groupes: out.append(r[:g]); r = r[g:]
     return "+" + ind + " " + " ".join(out), False
 
+# Préparer les changements séparément pour permettre une relecture
+# avant de donner à un autre outil le droit de les appliquer.
 def proposer(carnet, regles):
     k = [c for c in carnet["containers"] if c["name"] == regles.get("carnet", "iCloud")]
     if len(k) != 1: raise SystemExit("ARRET : carnet cible absent ou ambigu (%d trouvé)" % len(k))

@@ -7,6 +7,8 @@ from commun import *
 def verifier(A, Z, plan):
     a, z, ops = fiches(A), fiches(Z), {o["id"]: o["changes"] for o in plan["ops"]}
     tri = lambda g: sorted(g, key=str)
+    # Un plan correct peut malgré tout avoir fait disparaître une fiche
+    # hors périmètre. Comparer aussi les groupes et les conteneurs.
     structure = set(a) == set(z) and A["containers"] == Z["containers"] and tri(A["groups"]) == tri(Z["groups"])
     r = collections.Counter()
     for i, c in a.items():
